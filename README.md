@@ -55,6 +55,24 @@ The project involves constructing an 8-bit computer using breadboards, digital l
 - Circuit schematics
 - Binary and hexadecimal number systems
 
+
+## Documentation
+
+- [Phase 0 — Electronics Fundamentals](docs/phase-0-fundamentals.md)
+- [Bill of Materials](BOM.md)
+- [Hardware](hardware/)
+- [Schematics](schematics/)
+- [Datasheets](datasheets/)
+- [Software](software/)
+- [Testing](testing/)
+- [Build Log](build-log/)
+- [Project Images](images/)
+
+## Reference Design
+
+TITAN-8 is based on [Ben Eater's 8-bit breadboard computer](https://eater.net/8bit), with personal learning notes, construction documentation, and hardware testing.
+
+
 ## Author
 
 DeVaughn Henry
